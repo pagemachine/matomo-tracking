@@ -14,7 +14,7 @@ use Psr\Http\Message\RequestFactoryInterface;
 use Psr\Http\Message\UriFactoryInterface;
 use Psr\Log\LoggerInterface;
 
-final readonly class ActionTracker
+final readonly class ActionTracker implements ActionTrackerInterface
 {
     public function __construct(
         private UriFactoryInterface $uriFactory,
