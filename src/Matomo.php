@@ -6,7 +6,7 @@ namespace Pagemachine\MatomoTracking;
 
 use Pagemachine\MatomoTracking\Tracking\ActionFactoryInterface;
 use Pagemachine\MatomoTracking\Tracking\ActionInterface;
-use Pagemachine\MatomoTracking\Tracking\ActionTracker;
+use Pagemachine\MatomoTracking\Tracking\ActionTrackerInterface;
 use Pagemachine\MatomoTracking\Tracking\InstanceInterface;
 use Pagemachine\MatomoTracking\Tracking\TrackingException;
 use Pagemachine\MatomoTracking\Tracking\TrackingPreference;
@@ -19,7 +19,7 @@ final readonly class Matomo implements InstanceInterface
     public function __construct(
         private string $uri,
         private ActionFactoryInterface $actionFactory,
-        private ActionTracker $tracker,
+        private ActionTrackerInterface $tracker,
         private LoggerInterface $logger,
     ) {
     }
